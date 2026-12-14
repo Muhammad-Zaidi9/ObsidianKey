@@ -625,5 +625,5 @@ Python 3 · Streamlit · hashlib · bcrypt · Requests · secrets · csv
         render_team_cards([
             ("SZ", "Syed Muhammad Aun Zaidi", "BAI-25F-006"),
             ("HT", "Hasan Tariq", "BAI-25F-068"),
-            ("SS", "Syed Shayan", "BAI-25F-086"),
+            ("HF", "Huzaifa Farooq", "BAI-25F-007"),
         ])
